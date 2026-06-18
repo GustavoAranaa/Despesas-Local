@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css">
+    <title>Registro de Despesas</title>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Registro de Despesas</h1>
+
+    <form class="form-group" id="form-despesa">
+
+        <select id="ano">
+            <option value="">Ano</option>
+            <option value="2025">2025</option>
+            <option value="2026">2026</option>
+            <option value="2027">2027</option>
+        </select>
+
+        <select id="mes">
+            <option value="">Mês</option>
+            <option value="Janeiro">Janeiro</option>
+            <option value="Fevereiro">Fevereiro</option>
+            <option value="Março">Março</option>
+            <option value="Abril">Abril</option>
+            <option value="Maio">Maio</option>
+            <option value="Junho">Junho</option>
+            <option value="Julho">Julho</option>
+            <option value="Agosto">Agosto</option>
+            <option value="Setembro">Setembro</option>
+            <option value="Outubro">Outubro</option>
+            <option value="Novembro">Novembro</option>
+            <option value="Dezembro">Dezembro</option>
+        </select>
+
+        <input type="number" id="dia" min="1" max="31" placeholder="Dia">
+
+        <select id="tipo">
+            <option value="">Tipo</option>
+            <option value="alimentacao">Alimentação</option>
+            <option value="lazer">Lazer</option>
+            <option value="educacao">Educação</option>
+            <option value="saude">Saúde</option>
+            <option value="transporte">Transporte</option>
+        </select>
+
+        <input type="text" id="descricao" placeholder="Descrição">
+
+        <input type="number" id="valor" placeholder="Valor (R$)" step="0.01">
+
+        <button type="submit" class="btn">Salvar</button>
+
+    </form>
+
+    <h2>Despesas Registradas</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Data</th>
+                <th>Tipo</th>
+                <th>Descrição</th>
+                <th>Valor</th>
+            </tr>
+        </thead>
+
+        <tbody id="lista-despesas"></tbody>
+    </table>
+
+</body>
+
+</html>

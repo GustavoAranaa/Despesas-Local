@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    padding: 20px;
+}
+
+/* Menu de Navegacao */
+header {
+    background: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+header ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.logo {
+    height: 40px;
+    margin-right: 10px;
+}
+
+header a {
+    text-decoration: none;
+    color: #4a5568;
+    font-weight: 600;
+}
+
+header a:hover {
+    color: #3182ce;
+}
+
+/* Formulario */
+section {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 20px;
+    color: #2d3748;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Campos de entrada e selects */
+input, select {
+    padding: 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    flex: 1 1 140px; /* Faz os campos se adaptarem ao espaco */
+}
+
+input:focus, select:focus {
+    border-color: #3182ce;
+}
+
+/* Destaque para o campo de descricao ser maior */
+#descricao {
+    flex: 2 1 250px;
+}
+
+/* Botao de Salvar */
+.btn {
+    background: #3182ce;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    flex: 1 1 100%; /* Ocupa a linha toda em telas menores */
+}
+
+.btn:hover {
+    background: #2b6cb0;
+}
